@@ -1,9 +1,9 @@
-# Hospitals, Clinics & Cleanrooms / Pharmaceutical — Industry Sector Mockup
+# Hospitals, Clinics & Cleanrooms / Pharmaceutical - Industry Sector Mockup
 
 Static landing-page mockup for Bison Filters targeting two categories: **Hospitals & Clinics** and **Clean Rooms & Pharmaceutical**.
 
 ## Files
-- `index.html` — self-contained page (Tailwind via CDN, Google Fonts, no build step, no local assets). All images/logos load from `bisonfilters.com.au`.
+- `index.html` - self-contained page (Tailwind via CDN, Google Fonts, no build step, no local assets). All images/logos load from `bisonfilters.com.au`.
 
 ## GitHub Pages
 Deploy-ready. `index.html` renders as the folder's default document. If served at a project subpath, all links are absolute (external site or `#anchors`), so no `base-href` changes are needed.
